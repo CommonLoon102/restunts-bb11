@@ -1,6 +1,6 @@
 # Chocolate Stunts
 
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+A native PC/Mac/Android/Browser port (decompilation/recompilation) of Stunts 1.1 (Brøderbund version) for DOS.
 
 Website: https://commonloon102.github.io/restunts-bb11/
 
